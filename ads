@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "adsEnabled": false,
+  "adsEnabled": true,
   "appOpenEnabled": true,
   "appOpenAdUnitId": "",
   "rewardedEnabled": true,
